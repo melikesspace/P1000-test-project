@@ -1,0 +1,183 @@
+[38;5;112m[Appium][0m Welcome to Appium v3.5.2
+[38;5;112m[Appium][0m Non-default server [38;5;162m[21826af2][0m[38;5;160m[Logcat][0m Logcat terminated with code 255, signal null
+[38;5;162m[21826af2][0m[38;5;216m[AppiumDriver@7a80][0m Had trouble ending session 21826af2-28a8-4bf4-b929-2391148eef59: Error executing adbExec. Original error: 'Command ''C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s 0000150410PF1000249 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device '0000150410PF1000249' not found
+
+[38;5;196m[e7693b19][0m[38;5;7m[AndroidUiautomator2Driver@b1bc][0m Device 0000150410PF1000249 was not in the list of connected devices
+[38;5;180m[f84dc386][0m[38;5;-56m[AndroidUiautomator2Driver@7ef5][0m Device 0000150410PF1000249 was not in the list of connected devices
+/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> POST /wd/hub/session {"capabilities":{"firstMatch":[{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8283,"appium:udid":"0000150410PF1000249","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8283,"appium:udid":"0000150410PF1000249","platformName":"ANDROID"}}
+[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver
+[38;5;216m[AppiumDriver@7a80][0m Appium v3.5.2 creating new AndroidUiautomator2Driver (v8.1.0) session
+[38;5;216m[AppiumDriver@7a80][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;216m[AppiumDriver@7a80][0m Appium's BaseDriver version is 10.7.1
+[38;5;216m[AppiumDriver@7a80][0m AndroidUiautomator2Driver's BaseDriver version is 10.7.1
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Session created with session id: 21826af2-28a8-4bf4-b929-2391148eef59
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Found 3 'build-tools' folders under 'C:\Users\melike\AppData\Local\Android\Sdk' (newest first):
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m     C:\Users\melike\AppData\Local\Android\Sdk\build-tools\37.0.0
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m     C:\Users\melike\AppData\Local\Android\Sdk\build-tools\36.1.0
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m     C:\Users\melike\AppData\Local\Android\Sdk\build-tools\35.0.0
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Retrieving device list
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Using device: 0000150410PF1000249
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Subscribing c2262be3-1736-474f-bfa5-71fd9ee81821 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Subscribing c2262be3-1736-474f-bfa5-71fd9ee81821 to topic 'uiautomator2:sessionUdidContended'
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Subscribing c2262be3-1736-474f-bfa5-71fd9ee81821 to topic 'uiautomator2:sessionUdidReleased'
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Unsubscribing c2262be3-1736-474f-bfa5-71fd9ee81821 from topic 'uiautomator2:sessionUdidContended'
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Unsubscribing c2262be3-1736-474f-bfa5-71fd9ee81821 from topic 'uiautomator2:sessionUdidReleased'
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Relaxing hidden api policy
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\build-tools\37.0.0\aapt2.exe'
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Server packages are not going to be (re)installed
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Starting UIAutomator2 server 10.3.2
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Using UIAutomator2 server from 'C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v10.3.2.apk' and test from 'C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m socket hang up
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m socket hang up
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m socket hang up
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m socket hang up
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Determined the downstream protocol as 'W3C'
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Screen already unlocked, doing nothing
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Unsubscribing c2262be3-1736-474f-bfa5-71fd9ee81821 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Subscribing c2262be3-1736-474f-bfa5-71fd9ee81821 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;162m[21826af2][0m[38;5;216m[AppiumDriver@7a80][0m New AndroidUiautomator2Driver session created successfully, session 21826af2-28a8-4bf4-b929-2391148eef59 added to master session list
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session 200 5917 ms - 995
+[38;5;86m[HTTP][0m --> GET /status 
+[38;5;86m[HTTP][0m <-- GET /status 404 4 ms - 3117
+[38;5;162m[21826af2][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/timeouts {"implicit":60000}
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/timeouts 200 3 ms - 14
+[38;5;162m[21826af2][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/execute/sync {"script":"mobile: getSystemBars","args":[]}
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/execute/sync 200 171 ms - 148
+[38;5;162m[21826af2][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/execute/sync {"script":"mobile: activateApp","args":[{"appId":"com.edata.application.ecrapp","bundleId":"com.edata.application.ecrapp"}]}
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: bundleId
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/execute/sync 200 170 ms - 14
+[38;5;162m[21826af2][0m[38;5;86m[HTTP][0m --> GET /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/source 
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Replacing sessionId feccecab-121a-400c-a5eb-7358b6945a08 with 21826af2-28a8-4bf4-b929-2391148eef59
+[38;5;86m[HTTP][0m <-- GET /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/source 200 187 ms - 16587
+[38;5;162m[21826af2][0m[38;5;86m[HTTP][0m --> GET /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/screenshot 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59/screenshot 200 684 ms - 141580
+[38;5;162m[21826af2][0m[38;5;86m[HTTP][0m --> DELETE /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59 
+[38;5;162m[21826af2][0m[38;5;123m[BaseDriver][0m Unsubscribing c2262be3-1736-474f-bfa5-71fd9ee81821 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Did not get the confirmation of UiAutomator2 server session deletion. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:8283
+[38;5;162m[21826af2][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:8283
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Unable to remove system port forward: Error executing adbExec. Original error: 'Command ''C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s 0000150410PF1000249 forward --remove tcp\:8283' exited with code 1'; Command output: adb.exe: error: device '0000150410PF1000249' not found
+
+[38;5;162m[21826af2][0m[38;5;-14m[AndroidUiautomator2Driver@c226][0m Restoring hidden api policy to the device default configuration
+[38;5;162m[21826af2][0m[38;5;216m[AppiumDriver@7a80][0m Removing session 21826af2-28a8-4bf4-b929-2391148eef59 from our master session list
+[38;5;86m[HTTP][0m <-- DELETE /wd/hub/session/21826af2-28a8-4bf4-b929-2391148eef59 500 280 ms - 2058
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> POST /wd/hub/session {"capabilities":{"firstMatch":[{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8249,"appium:udid":"0000150410PF1000249","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8249,"appium:udid":"0000150410PF1000249","platformName":"ANDROID"}}
+[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver
+[38;5;216m[AppiumDriver@7a80][0m Appium v3.5.2 creating new AndroidUiautomator2Driver (v8.1.0) session
+[38;5;216m[AppiumDriver@7a80][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;216m[AppiumDriver@7a80][0m Appium's BaseDriver version is 10.7.1
+[38;5;216m[AppiumDriver@7a80][0m AndroidUiautomator2Driver's BaseDriver version is 10.7.1
+[38;5;196m[e7693b19][0m[38;5;7m[AndroidUiautomator2Driver@b1bc][0m Session created with session id: e7693b19-c532-483d-9104-f22bc0825598
+[38;5;196m[e7693b19][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;196m[e7693b19][0m[38;5;7m[AndroidUiautomator2Driver@b1bc][0m Retrieving device list
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session 500 88 ms - 2421
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 0 ms - 110
+[38;5;86m[HTTP][0m --> POST /wd/hub/session {"capabilities":{"firstMatch":[{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8244,"appium:udid":"0000150410PF1000249","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8244,"appium:udid":"0000150410PF1000249","platformName":"ANDROID"}}
+[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver
+[38;5;216m[AppiumDriver@7a80][0m Appium v3.5.2 creating new AndroidUiautomator2Driver (v8.1.0) session
+[38;5;216m[AppiumDriver@7a80][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;216m[AppiumDriver@7a80][0m Appium's BaseDriver version is 10.7.1
+[38;5;216m[AppiumDriver@7a80][0m AndroidUiautomator2Driver's BaseDriver version is 10.7.1
+[38;5;180m[f84dc386][0m[38;5;-56m[AndroidUiautomator2Driver@7ef5][0m Session created with session id: f84dc386-912e-4f78-9681-f283928a7e6a
+[38;5;180m[f84dc386][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;180m[f84dc386][0m[38;5;-56m[AndroidUiautomator2Driver@7ef5][0m Retrieving device list
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session 500 69 ms - 2421
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> POST /wd/hub/session {"capabilities":{"firstMatch":[{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8247,"appium:udid":"0000150410PF1009097","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"SmartPeak P1000 ECR (Android 13)","appium:newCommandTimeout":1800,"appium:platformVersion":"13","appium:systemPort":8247,"appium:udid":"0000150410PF1009097","platformName":"ANDROID"}}
+[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver
+[38;5;216m[AppiumDriver@7a80][0m Appium v3.5.2 creating new AndroidUiautomator2Driver (v8.1.0) session
+[38;5;216m[AppiumDriver@7a80][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;216m[AppiumDriver@7a80][0m Appium's BaseDriver version is 10.7.1
+[38;5;216m[AppiumDriver@7a80][0m AndroidUiautomator2Driver's BaseDriver version is 10.7.1
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Session created with session id: f7d2bcef-7e64-40b8-ba0f-0436550700ef
+[38;5;183m[f7d2bcef][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Retrieving device list
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Using device: 0000150410PF1009097
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Subscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Subscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 to topic 'uiautomator2:sessionUdidContended'
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Subscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 to topic 'uiautomator2:sessionUdidReleased'
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Unsubscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 from topic 'uiautomator2:sessionUdidContended'
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Unsubscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 from topic 'uiautomator2:sessionUdidReleased'
+[38;5;183m[f7d2bcef][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+[38;5;183m[f7d2bcef][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Relaxing hidden api policy
+[38;5;183m[f7d2bcef][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\melike\AppData\Local\Android\Sdk\build-tools\37.0.0\aapt2.exe'
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Server packages are not going to be (re)installed
+[38;5;183m[f7d2bcef][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Starting UIAutomator2 server 10.3.2
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Using UIAutomator2 server from 'C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v10.3.2.apk' and test from 'C:\Users\melike\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m socket hang up
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m socket hang up
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Determined the downstream protocol as 'W3C'
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Screen already unlocked, doing nothing
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Unsubscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Subscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;183m[f7d2bcef][0m[38;5;216m[AppiumDriver@7a80][0m New AndroidUiautomator2Driver session created successfully, session f7d2bcef-7e64-40b8-ba0f-0436550700ef added to master session list
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session 200 3841 ms - 995
+[38;5;86m[HTTP][0m --> GET /status 
+[38;5;86m[HTTP][0m <-- GET /status 404 2 ms - 3117
+[38;5;183m[f7d2bcef][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/timeouts {"implicit":60000}
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/timeouts 200 1 ms - 14
+[38;5;183m[f7d2bcef][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/execute/sync {"script":"mobile: getSystemBars","args":[]}
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/execute/sync 200 151 ms - 148
+[38;5;183m[f7d2bcef][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/execute/sync {"script":"mobile: activateApp","args":[{"appId":"com.edata.application.ecrapp","bundleId":"com.edata.application.ecrapp"}]}
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: bundleId
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/execute/sync 200 170 ms - 14
+[38;5;183m[f7d2bcef][0m[38;5;86m[HTTP][0m --> GET /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/source 
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Replacing sessionId 089e25b2-7fbd-4784-9e31-c9d722dcb6d3 with f7d2bcef-7e64-40b8-ba0f-0436550700ef
+[38;5;86m[HTTP][0m <-- GET /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/source 200 452 ms - 49627
+[38;5;183m[f7d2bcef][0m[38;5;86m[HTTP][0m --> GET /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/screenshot 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef/screenshot 200 731 ms - 157736
+[38;5;183m[f7d2bcef][0m[38;5;86m[HTTP][0m --> DELETE /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef 
+[38;5;183m[f7d2bcef][0m[38;5;123m[BaseDriver][0m Unsubscribing 9fa41b0c-d3ce-4e6b-9664-e3dbbdd2f5f9 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;183m[f7d2bcef][0m[38;5;-1m[AndroidUiautomator2Driver@9fa4][0m Restoring hidden api policy to the device default configuration
+[38;5;183m[f7d2bcef][0m[38;5;216m[AppiumDriver@7a80][0m Removing session f7d2bcef-7e64-40b8-ba0f-0436550700ef from our master session list
+[38;5;86m[HTTP][0m <-- DELETE /wd/hub/session/f7d2bcef-7e64-40b8-ba0f-0436550700ef 200 744 ms - 14
