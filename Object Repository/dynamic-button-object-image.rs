@@ -3,7 +3,7 @@
    <description></description>
    <name>dynamic-button-object-image</name>
    <tag></tag>
-   <elementGuidId>70c23579-a815-4cf8-a0df-ef61c23e54f0</elementGuidId>
+   <elementGuidId>b24a931b-6aec-4ecd-8966-bcd2d4cc5422</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
@@ -14,7 +14,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@resource-id='com.edata.application.ecrapp:id/${icon_id}']&#xd;
+         <value>//*[@resource-id='com.edata.application.ecrapp:id/${icon-id}']&#xd;
 </value>
       </entry>
    </locatorCollection>

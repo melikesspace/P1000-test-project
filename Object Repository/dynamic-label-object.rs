@@ -3,7 +3,7 @@
    <description></description>
    <name>dynamic-label-object</name>
    <tag></tag>
-   <elementGuidId>98517558-ccbf-468e-905b-268efad0d745</elementGuidId>
+   <elementGuidId>52af7edc-280f-44d1-9e1a-31b7295554c9</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
@@ -14,7 +14,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@text='${metin}']</value>
+         <value>//*[@text='${text}']</value>
       </entry>
    </locatorCollection>
    <locatorStrategy>XPATH</locatorStrategy>

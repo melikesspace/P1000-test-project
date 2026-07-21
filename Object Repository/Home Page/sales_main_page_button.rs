@@ -3,7 +3,7 @@
    <description></description>
    <name>sales_main_page_button</name>
    <tag></tag>
-   <elementGuidId>81d44a97-2f77-48c7-975d-8ddeb6356d05</elementGuidId>
+   <elementGuidId>f25c4a61-3fef-491d-b07e-f9154981ea99</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
@@ -13,7 +13,7 @@
       <name>class</name>
       <type>Main</type>
       <value>android.widget.Button</value>
-      <webElementGuid>c76fef25-db8a-4ff5-b88d-656ac207b2a5</webElementGuid>
+      <webElementGuid>589ea238-789a-48fa-bdac-312d20ef5480</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +21,7 @@
       <name>index</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>ebdb4f55-0027-45d9-93fb-988866845670</webElementGuid>
+      <webElementGuid>49807571-3c15-4ef9-a786-3bc15ee6214d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +29,7 @@
       <name>resource-id</name>
       <type>Main</type>
       <value>com.edata.application.ecrapp:id/sales_main_page_button</value>
-      <webElementGuid>2914a52d-0300-4ee4-be47-fac9856e2032</webElementGuid>
+      <webElementGuid>5856e74b-7c6f-437a-9958-0ce102f09dad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>package</name>
       <type>Main</type>
       <value>com.edata.application.ecrapp</value>
-      <webElementGuid>253cd4c8-b4f4-4fdf-b9ea-7ce87fe5d87e</webElementGuid>
+      <webElementGuid>2d1606df-323a-4b18-973b-2f381d501327</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>checkable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>fb6fdda0-4c6d-4122-b960-2c10974808f1</webElementGuid>
+      <webElementGuid>d58f794d-d09f-4a0a-b483-5d30c3810139</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>checked</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>f2598ecc-7923-4251-9577-39d9c299149d</webElementGuid>
+      <webElementGuid>009d8efb-5b5d-4e83-a2b7-81b661c32922</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>clickable</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>731d806a-6131-4657-b460-2f976dfaa202</webElementGuid>
+      <webElementGuid>dce50473-51c1-4701-a7a8-923149e287de</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>enabled</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>93aa4310-db83-41e3-8e45-23d201d0ce06</webElementGuid>
+      <webElementGuid>6a5f8d15-590d-428b-b18e-060ff239f685</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>focusable</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>ae91b9fd-e695-426b-b6e2-3d80ed0b4174</webElementGuid>
+      <webElementGuid>85b7ebb4-bdc9-44a4-83b6-d12878f98c65</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>focused</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>87dd739c-e04c-4e8b-ae28-57cdd79195f6</webElementGuid>
+      <webElementGuid>d60486fc-f398-4948-83f7-44287f7ec835</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>scrollable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>b8de5546-e70d-4c38-ae72-edfe1a0367d2</webElementGuid>
+      <webElementGuid>bdc7e5d8-adfd-41a0-bcab-6094ee455f77</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>long-clickable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>613e824c-a5a8-4b9e-97ff-cd8a21e57bdd</webElementGuid>
+      <webElementGuid>b082b894-75e9-453b-bba3-e1682f0a06ef</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -109,7 +109,7 @@
       <name>password</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>8669f46e-3fb0-4215-ae36-001c518cd828</webElementGuid>
+      <webElementGuid>dcdaaa63-c147-452a-a60d-063552ea8aa1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -117,7 +117,7 @@
       <name>selected</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>ddc3bbae-fda5-4c4c-b993-1aff9d429412</webElementGuid>
+      <webElementGuid>86965d8d-01ef-4676-9765-99370480dfe0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>x</name>
       <type>Main</type>
       <value>64</value>
-      <webElementGuid>5055988e-5f43-4cee-ac33-dc7e22e06ca5</webElementGuid>
+      <webElementGuid>0d31c01c-8e34-4f91-b57c-d57ef28d5db7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -133,7 +133,7 @@
       <name>y</name>
       <type>Main</type>
       <value>144</value>
-      <webElementGuid>1f3382f6-a441-422c-8f14-94df7b82d633</webElementGuid>
+      <webElementGuid>f317844c-046c-455b-8df9-dae08cf33094</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -141,7 +141,7 @@
       <name>width</name>
       <type>Main</type>
       <value>264</value>
-      <webElementGuid>e96c3175-27e7-43a5-bb48-34c68cfcd7bc</webElementGuid>
+      <webElementGuid>b810dcaf-69f9-4570-b6fa-0493a82e6379</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -149,7 +149,7 @@
       <name>height</name>
       <type>Main</type>
       <value>256</value>
-      <webElementGuid>68685c9a-b8e8-4f04-8da0-4a94534a9d8c</webElementGuid>
+      <webElementGuid>26d32407-3c8a-49d8-a18b-fbdb702b2cec</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -157,7 +157,7 @@
       <name>a11y-focused</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>051f1917-2264-4349-86d5-b857c2680828</webElementGuid>
+      <webElementGuid>998d4646-572d-4e98-8869-42d6937dfff5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -165,7 +165,7 @@
       <name>a11y-important</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>07e4e66b-6d2b-4e83-bd33-e12b76688ae4</webElementGuid>
+      <webElementGuid>1449c609-f0bb-48f8-b231-0f94c04da043</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -173,7 +173,7 @@
       <name>bounds</name>
       <type>Main</type>
       <value>[64,144][328,400]</value>
-      <webElementGuid>0528d149-c57c-406c-a5cf-5c18f1593f9d</webElementGuid>
+      <webElementGuid>6ebb38c5-6d64-4dbe-b925-9a197ffa0cdd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -181,7 +181,7 @@
       <name>content-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>93d566ad-1843-490b-bcda-1664c6b47f1b</webElementGuid>
+      <webElementGuid>a2926b41-ef30-4ad8-9623-0fafe3a7d415</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -189,7 +189,7 @@
       <name>context-clickable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>7cdc60d9-16fa-411a-83a1-30e1df8ae27e</webElementGuid>
+      <webElementGuid>dc491bb4-30d6-4944-98fd-0d73e3bce4f2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -197,7 +197,7 @@
       <name>dismissable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>9a3ad001-b391-447b-94ea-f7c58330db35</webElementGuid>
+      <webElementGuid>8216f4ee-2996-4426-8a10-fa51bbf326a3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -205,7 +205,7 @@
       <name>displayed</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>0104c8ee-7bd4-462a-8d81-614662f22ec8</webElementGuid>
+      <webElementGuid>e7fd2882-0a2c-4b6f-9a39-df4fb6d02e52</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -213,7 +213,7 @@
       <name>drawing-order</name>
       <type>Main</type>
       <value>2</value>
-      <webElementGuid>8441b189-1853-4d15-8521-b947dd2adb3f</webElementGuid>
+      <webElementGuid>b53ac318-0d5b-4f82-a43d-f2e602e83a23</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -221,7 +221,7 @@
       <name>heading</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>7de1798b-4d6c-4073-8b60-a31ab141ccd3</webElementGuid>
+      <webElementGuid>e35917ac-0fa2-48e9-9b0b-e38177491d90</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -229,7 +229,7 @@
       <name>live-region</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>69111b62-6130-4eda-8ff5-78bbed9f2866</webElementGuid>
+      <webElementGuid>ba73abb9-49a2-4994-aed2-d3c5418e9384</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -237,7 +237,7 @@
       <name>screen-reader-focusable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>4bee0566-4003-4f1a-8eee-ac60a60a1eca</webElementGuid>
+      <webElementGuid>11a7ac73-2a54-421b-bc22-5ff593297f02</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -245,7 +245,7 @@
       <name>showing-hint</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>9ebeae72-d948-48f3-abca-7068ac59c0cf</webElementGuid>
+      <webElementGuid>da0856dc-b3b7-4c73-bcc4-926f6614e280</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -253,7 +253,7 @@
       <name>text</name>
       <type>Main</type>
       <value></value>
-      <webElementGuid>6d311a46-512d-4205-a9d7-90f4bc196cda</webElementGuid>
+      <webElementGuid>6dc7edf0-3f40-41ca-8d77-03520e2ca6a5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -261,7 +261,7 @@
       <name>text-entry-key</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>321751c8-7106-4fe7-848e-c630989f95ab</webElementGuid>
+      <webElementGuid>23e2415c-96fa-4378-9efd-a43bb2b64f6e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -269,7 +269,7 @@
       <name>window-id</name>
       <type>Main</type>
       <value>248</value>
-      <webElementGuid>995e6dc4-b88a-45e4-bf83-510869852049</webElementGuid>
+      <webElementGuid>ab838515-b583-41c8-a0ba-cc11a5dfb198</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -277,49 +277,49 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//hierarchy/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.widget.Button[1]</value>
-      <webElementGuid>67a98ed4-b838-444c-a659-00bbf95d6993</webElementGuid>
+      <webElementGuid>f7a5db3f-2561-4285-b058-1f9afb7d25c3</webElementGuid>
    </webElementProperties>
    <locatorCollection>
       <entry>
-         <key>CLASS_NAME</key>
-         <value>android.widget.Button</value>
-      </entry>
-      <entry>
-         <key>CUSTOM</key>
-      </entry>
-      <entry>
-         <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.Button&quot;).resourceId(&quot;com.edata.application.ecrapp:id/sales_main_page_button&quot;)</value>
-      </entry>
-      <entry>
-         <key>IOS_PREDICATE_STRING</key>
-      </entry>
-      <entry>
-         <key>NAME</key>
-      </entry>
-      <entry>
          <key>ID</key>
          <value>com.edata.application.ecrapp:id/sales_main_page_button</value>
+      </entry>
+      <entry>
+         <key>IOS_CLASS_CHAIN</key>
+      </entry>
+      <entry>
+         <key>ACCESSIBILITY</key>
+      </entry>
+      <entry>
+         <key>CLASS_NAME</key>
+         <value>android.widget.Button</value>
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
          <value>//*[@class = 'android.widget.Button' and @resource-id = 'com.edata.application.ecrapp:id/sales_main_page_button' and (@text = '' or . = '')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@resource-id='com.edata.application.ecrapp:id/sales_main_page_button']</value>
+         <key>ANDROID_VIEWTAG</key>
       </entry>
       <entry>
          <key>IMAGE</key>
       </entry>
       <entry>
-         <key>IOS_CLASS_CHAIN</key>
+         <key>ANDROID_UI_AUTOMATOR</key>
+         <value>new UiSelector().className(&quot;android.widget.Button&quot;).resourceId(&quot;com.edata.application.ecrapp:id/sales_main_page_button&quot;)</value>
       </entry>
       <entry>
-         <key>ANDROID_VIEWTAG</key>
+         <key>XPATH</key>
+         <value>//*[@resource-id='com.edata.application.ecrapp:id/sales_main_page_button']</value>
       </entry>
       <entry>
-         <key>ACCESSIBILITY</key>
+         <key>CUSTOM</key>
+      </entry>
+      <entry>
+         <key>IOS_PREDICATE_STRING</key>
+      </entry>
+      <entry>
+         <key>NAME</key>
       </entry>
    </locatorCollection>
    <locatorStrategy>XPATH</locatorStrategy>

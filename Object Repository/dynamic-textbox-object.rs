@@ -3,7 +3,7 @@
    <description></description>
    <name>dynamic-textbox-object</name>
    <tag></tag>
-   <elementGuidId>29658629-e5cc-40c5-a21d-6fe7bad04511</elementGuidId>
+   <elementGuidId>e3d697ad-5ef9-4f90-a434-8dbbea8c724d</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
@@ -14,7 +14,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@resource-id='com.edata.application.ecrapp:id/${kutu_id}']</value>
+         <value>//*[@resource-id='com.edata.application.ecrapp:id/${txtbox-id}']</value>
       </entry>
    </locatorCollection>
    <locatorStrategy>XPATH</locatorStrategy>
