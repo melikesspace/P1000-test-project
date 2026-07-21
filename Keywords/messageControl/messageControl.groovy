@@ -25,18 +25,18 @@ public class messageControl {
 	
     //An escape function for exiting from the sales page to the home page after a potential fail  
 	@Keyword		
-	def saleEscape(bool warningAvailable) {levelIcon
+	def saleEscape(boolean warningAvailable) {
            
 		Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Fiş İptal']), 0)	
-		  if(verifyElementExist(findTestObject('Object Reposity/dynamic-button-object-image',[('icon-id'):'levelIcon']), 0)) {
-			  if(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Kapat']), 0) {
-				  Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Kapat']).0)
+		  if(Mobile.verifyElementExist(findTestObject('Object Reposity/dynamic-button-object-image',[('icon-id'):'levelIcon']), 0)) {
+			  if(Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Kapat']),0)) {
+				  Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Kapat']),0)
 			  }else {
-				  Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Evet']).0)
+				  Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Evet']),0)
 				  
 			  }			  
 		  }	else {
-			  Mobile.tap(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'home']).0)
+			  Mobile.tap(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'home']),0)
 			  
 		  }
 		
@@ -47,8 +47,8 @@ public class messageControl {
 	
 	def cashierAdminLogin() {
 		
-		    bool adminLogin = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Kasiyer Girişi']), 0)
-			bool cashierLogin = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Yönetici Girişi']), 0)
+		    boolean adminLogin = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Kasiyer Girişi']), 0)
+			boolean cashierLogin = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Yönetici Girişi']), 0)
 			
 			if(cashierLogin) {
 				//Select the cashier
