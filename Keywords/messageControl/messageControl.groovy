@@ -17,7 +17,7 @@ import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
-
+import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 import internal.GlobalVariable
 
 public class messageControl {
@@ -27,63 +27,55 @@ public class messageControl {
 	@Keyword		
 	def static saleEscape(boolean warningAvailable) {
            
-		Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Fiş İptal']), 0)	
-		  if(Mobile.verifyElementExist(findTestObject('Object Reposity/dynamic-button-object-image',[('icon-id'):'levelIcon']), 0)) {
+		Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Fiş İptal']), 0)
+		boolean levelIconExist = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'levelIcon']), 2, FailureHandling.OPTIONAL)
+		  if(levelIconExist) {
 			  if(Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Kapat']),0)) {
 				  Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Kapat']),0)
 			  }else {
 				  Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Evet']),0)
 				  
 			  }			  
-		  }	else {
+		  }	else 
 			  Mobile.tap(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'home']),0)
-			  
-		  }
-		
 	}
 	
+	
+	
+	
+	@Keyword
+	def static serviceInOut() {
+		
+		imageBtnClick('home')
+		
+		if(Mobile.verifyElementExist(findTextObject('Object Repository/dynamic-label-object',[('text'):'Hangi İşlemi Yaptınız?']),5)) {
+			btnClick('')
+		}
+	}
 	
 	
 	@Keyword
 	def static cashierAdminLogin() {
 		
-		    boolean cashierLogin = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Kasiyer Girişi']), 1, FailureHandling.OPTIONAL)
+		    boolean cashierLogin = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Kasiyer Girişi']), 5, FailureHandling.OPTIONAL)
 						
 			if(cashierLogin) {
 				//Select the cashier
 				//Open the cashier spinner menu
-				Mobile.tap(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierSpinner']), 1)
+				Mobile.tap(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierSpinner']), 5)
 				//Select cashier a
-				Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'a']),1)
-				//Click on the password textbox
-				Mobile.tap(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierPasswordEditText']), 0)
-				//Enter password
-				Mobile.delay(0.5)
-				Mobile.tapAtPosition(150, 800)
-				Mobile.delay(0.25)
-				Mobile.tapAtPosition(350, 800)
-				Mobile.delay(0.25)
-				Mobile.tapAtPosition(550, 800)
-				Mobile.delay(0.25)
-				Mobile.tapAtPosition(150, 900)
-				//Confirm login
-				Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Giriş']),0)
+				Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'a']),5)
+				Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierPasswordEditText']),5,FailureHandling.OPTIONAL)
+				Mobile.setText(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierPasswordEditText']), '1234', 5)
+				Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Giriş']),5)
 				return
 			}else {
 		
-			//Click on the password textbox
-			Mobile.tap(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierPasswordEditText']), 0)
-			//Enter password
-			Mobile.delay(0.5)
-			Mobile.tapAtPosition(150, 800)
-			Mobile.delay(0.25)
-			Mobile.tapAtPosition(350, 800)
-			Mobile.delay(0.25)
-			Mobile.tapAtPosition(550, 800)
-			Mobile.delay(0.25)
-			Mobile.tapAtPosition(150, 900)
-			//Confirm login
-			Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Giriş']),0)
+				Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierPasswordEditText']),5,FailureHandling.OPTIONAL)
+				
+				Mobile.setText(findTestObject('Object Repository/dynamic-textbox-object',[('txtbox-id'):'cashierPasswordEditText']), '1234', 5)
+				
+				Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Giriş']),5)
 			return
 			
 		    }
@@ -95,10 +87,10 @@ public class messageControl {
 	@Keyword
 	
 	def static paymentError() {
-		if(Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Ödeme Türü']), 0)) {
+		if(Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Ödeme Türü']), 5)) {
 			return
 		}else {
-			Mobile.tap(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'home']),0)			
+			Mobile.tap(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'home']),5)			
 			Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Fiş İptal']), 0.5)		
 			Mobile.tap(findTestObject('Object Repository/dynamic-button-object',[('button-name'):'Evet']),0.5)			
 			Mobile.tap(findTestObject('Object Repository/dynamic-button-object-image',[('icon-id'):'home']),5)				
@@ -137,20 +129,18 @@ public class messageControl {
 		Mobile.tap(findTestObject('Object Repository/dynamic-textbox-object', [('txtbox-id') : btnName]), 5)
 	}
 	
-	//Detect a message thrown 
 	@Keyword
-    def static String detectMessage() {
+	def static String detectMessage() {
         
         boolean messageDetect = Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-message-object'), 5, FailureHandling.OPTIONAL)
         
         if (messageDetect) {
             String messageText = Mobile.getText(findTestObject('Object Repository/dynamic-message-object'), 5)
+			KeywordUtil.markFailed("Uyarı mesajı tespit edildi: " + messageText)
             return messageText
             
-        } else {
-            
+        } else             
             return "" 
-        }
     }
 	
 	//Detect a text to validate position or else
@@ -159,6 +149,67 @@ public class messageControl {
 		
 		Mobile.tap(findTestObject('Object Repository/dynamic-label-object', [('text') : text]), 5)
 	}
+	
+	
+	
+	
+	
+	@Keyword
+	def static setValidatedDate(String day, String month, String year) {
+		
+		
+		int d = day.toInteger()
+		int m = month.toInteger()
+		int y = year.toInteger()
+		
+		
+		if (m < 1 || m > 12) {
+			KeywordUtil.markFailedAndStop("System Error: Invalid month (${m}). Month must be between 1 and 12.")
+		}
+		
+		
+		int maxDays = 31
+		
+		if (m == 4 || m == 6 || m == 9 || m == 11) {
+			
+			maxDays = 30
+			
+		} else if (m == 2) {
+			
+			boolean isLeapYear = (y % 4 == 0 && y % 100 != 0) || (y % 400 == 0)
+			maxDays = isLeapYear ? 29 : 28
+		}
+		
+		if (d < 1 || d > maxDays) {
+			KeywordUtil.markFailedAndStop("System Error: Invalid day (${d}) for month (${m}) in year (${y}). Max allowed is ${maxDays}.")
+		}
+		
+		String formattedDay = String.format("%02d", d)
+		String formattedMonth = String.format("%02d", m)
+		String finalDate = formattedDay + "." + formattedMonth + "." + year
+		
+		Mobile.tap( findTestObject('Object Repository/Service/Belirli Tarihler Arasi Olay Kaydi/date-edit-icon')  , 2)
+		
+		Mobile.setText(findTestObject('Object Repository/Service/Belirli Tarihler Arasi Olay Kaydi/tarih-txtbox'), finalDate, 2)
+		
+		Mobile.tap(  findTestObject('Object Repository/dynamic-button-object',[('text'):'Tamam'])  , 2)
+		
+		println("System Log: Date successfully validated and set to " + finalDate)
+	}
+	
+	
+	
+	
+	@Keyword
+	def static clickBack() {		
+		Mobile.tap(findTestObject('Object Repository/back-button-object'), 5)
+	}
+	
+	
+	
+	
+	
+	
 	
 	
 }
