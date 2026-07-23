@@ -3,7 +3,7 @@
    <description></description>
    <name>dynamic-message-object</name>
    <tag></tag>
-   <elementGuidId>00000000-0000-0000-0000-000000000000</elementGuidId>
+   <elementGuidId>25038ae0-ac66-4d4f-8470-800f16bc6366</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
@@ -13,7 +13,7 @@
       <name>clickable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>dfdc80ca-fd2e-4a93-9bc0-0dd6b436a538</webElementGuid>
+      <webElementGuid>8f2edde5-b799-45cd-8fed-70952874c020</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +21,7 @@
       <name>live-region</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>dbfe7350-9280-466a-9b46-a3ac43c78bd4</webElementGuid>
+      <webElementGuid>1bd0aea2-9def-42bd-93ac-723d3169b96b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,7 +29,7 @@
       <name>window-id</name>
       <type>Main</type>
       <value>29</value>
-      <webElementGuid>0a186091-2a52-4492-99d4-54ba9033ed11</webElementGuid>
+      <webElementGuid>61e02585-85ed-4a50-a7b7-79e7f3ec443f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>enabled</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>a14822be-deaf-4636-8488-55777ce01967</webElementGuid>
+      <webElementGuid>7305c45e-7b9c-4326-acc2-1ed358bdd7fe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>screen-reader-focusable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>f15e74a5-8d0d-4f1a-9ca3-e0c1ad7368e8</webElementGuid>
+      <webElementGuid>619eac29-2e0e-4d48-a335-98f27249b1b2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>password</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>1d817227-488d-48f8-ba1f-38dc120762d6</webElementGuid>
+      <webElementGuid>2ce976e3-a40c-4c8b-b4ea-40fc5adf45c3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>/hierarchy/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.TextView</value>
-      <webElementGuid>de868b0b-0f16-40a5-95f9-d771a2b50e31</webElementGuid>
+      <webElementGuid>6ff56b70-b2ce-42b1-b78d-4bf2718074ab</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>checked</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>9789afaf-9b77-4b2a-b66a-b110f496afd0</webElementGuid>
+      <webElementGuid>7bd0c68f-60df-44bc-8c6f-43f6d865418d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>long-clickable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>102b0ccf-4109-4877-9b27-ef86b4dda185</webElementGuid>
+      <webElementGuid>cc506132-ad9d-48e9-a9ea-4c976f9a76bc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>context-clickable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>2e742901-0fa3-4d6e-83f2-1dea00bc29a8</webElementGuid>
+      <webElementGuid>3edc5b89-b006-4414-b280-0387651f10eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -93,7 +93,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Bu ödeme türü için ödenecek ürün bulunmamaktadır</value>
-      <webElementGuid>0055b8be-abdb-4b8a-a96f-41d6f5101bf2</webElementGuid>
+      <webElementGuid>48734cdd-09b5-41f6-8166-0fe3f9fb295b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>showing-hint</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>16c3f629-f836-47b0-9f9d-714dcd521b1c</webElementGuid>
+      <webElementGuid>2976744a-e14c-4e94-ad67-89e529f4b371</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -109,7 +109,7 @@
       <name>a11y-important</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>28d67bdc-0d3f-4adb-81b1-9128203a5769</webElementGuid>
+      <webElementGuid>c1dc1d10-4d4f-4839-a753-c3d08ad98e99</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -117,7 +117,7 @@
       <name>class</name>
       <type>Main</type>
       <value>android.widget.TextView</value>
-      <webElementGuid>8e8ba969-dc4d-4a79-8e96-4bb1a4750c07</webElementGuid>
+      <webElementGuid>3c9e3036-66ca-4cf1-bb71-f1e37655f655</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>scrollable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>cfbdc354-412d-462b-9da3-344894a2c30d</webElementGuid>
+      <webElementGuid>7b0a8902-96ca-4af2-83bd-d2e57934fb6c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -133,7 +133,7 @@
       <name>selected</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>4ae158e6-9a85-4594-a520-93ef9bc9dbee</webElementGuid>
+      <webElementGuid>51335e70-9901-4f96-aec1-6f3eae165c66</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -141,7 +141,7 @@
       <name>displayed</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>e3d843da-d5e2-4e0c-b039-2cf671cbae00</webElementGuid>
+      <webElementGuid>d30f9ace-b6f2-4192-815d-48594e2e26e1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -149,7 +149,7 @@
       <name>package</name>
       <type>Main</type>
       <value>com.edata.application.ecrapp</value>
-      <webElementGuid>57b72c6c-5be4-4272-b630-c97004411b24</webElementGuid>
+      <webElementGuid>e42a7f59-20b4-4013-a550-0614d0033d2f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -157,7 +157,7 @@
       <name>a11y-focused</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>be71962c-74ae-4012-b764-e5c8e2c84ff1</webElementGuid>
+      <webElementGuid>06b09f64-4cb4-4789-b106-2e8ba94a70bc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -165,7 +165,7 @@
       <name>content-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>4299da8b-ae40-4845-a54b-6fd659cc3185</webElementGuid>
+      <webElementGuid>b68ee2b9-e0e3-464c-a823-a375e0ac49d6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -173,7 +173,7 @@
       <name>dismissable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>f9acf975-5256-463b-9345-708baccbb751</webElementGuid>
+      <webElementGuid>b6d496f8-0931-4014-a42f-7e0a8409192d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -181,7 +181,7 @@
       <name>checkable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>a59c6ccf-0e23-4b31-9689-12c6af04a159</webElementGuid>
+      <webElementGuid>f6285a3b-b9b4-4278-94a8-1c2280494873</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -189,7 +189,7 @@
       <name>heading</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>45731607-4699-4b2b-902f-3fcdc3c8d8fd</webElementGuid>
+      <webElementGuid>e71feca4-0ca7-448d-988e-9c1c82e3b376</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -197,7 +197,7 @@
       <name>index</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>bb5bbd14-84d7-4ec7-9026-5fcc6c539741</webElementGuid>
+      <webElementGuid>c2b13d9a-f55f-4b5b-9411-15ae0a46e11d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -205,7 +205,7 @@
       <name>focusable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>fbe98b5f-ae1b-4fa0-b5d2-d76f4c5fd571</webElementGuid>
+      <webElementGuid>23bf012f-9d38-437c-8137-40116398ca13</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -213,7 +213,7 @@
       <name>resource-id</name>
       <type>Main</type>
       <value>com.edata.application.ecrapp:id/snackbar_text</value>
-      <webElementGuid>eb6242f6-9ee9-40b0-9d32-5dc19f226e5b</webElementGuid>
+      <webElementGuid>76da441e-bd5f-44ef-a1fb-d8a610810df6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -221,7 +221,7 @@
       <name>focused</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>ecd77d27-ae1a-4f45-8de0-d354a77cb725</webElementGuid>
+      <webElementGuid>7c837b79-1f12-4ba3-b316-6d7776907b7a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -229,7 +229,7 @@
       <name>bounds</name>
       <type>Main</type>
       <value>[48,1122][672,1264]</value>
-      <webElementGuid>a8674d5f-a64f-4eab-afac-405f5834bd76</webElementGuid>
+      <webElementGuid>2e16e56e-60ff-4dfa-b9b2-c3e305957f17</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -237,7 +237,7 @@
       <name>drawing-order</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>aeb1dbc4-19a2-4a90-9285-3276d8844201</webElementGuid>
+      <webElementGuid>c07cd18b-39b6-4396-98ac-53c5991ad282</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -245,9 +245,13 @@
       <name>text-entry-key</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>f4354d82-e7b8-4e9a-bc2f-d6222438ccb9</webElementGuid>
+      <webElementGuid>cde2d7b7-062c-4a6c-85f6-ff5569d11a2b</webElementGuid>
    </webElementProperties>
    <locatorCollection>
+      <entry>
+         <key>ANDROID_UI_AUTOMATOR</key>
+         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;Bu ödeme türü için ödenecek ürün bulunmamaktadır&quot;).resourceId(&quot;com.edata.application.ecrapp:id/snackbar_text&quot;)</value>
+      </entry>
       <entry>
          <key>ID</key>
          <value>com.edata.application.ecrapp:id/snackbar_text</value>
@@ -257,33 +261,29 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.TextView' and (@text = 'Bu ödeme türü için ödenecek ürün bulunmamaktadır' or . = 'Bu ödeme türü için ödenecek ürün bulunmamaktadır') and @resource-id = 'com.edata.application.ecrapp:id/snackbar_text']</value>
+         <value>//*[(@text = 'Bu ödeme türü için ödenecek ürün bulunmamaktadır' or . = 'Bu ödeme türü için ödenecek ürün bulunmamaktadır') and @class = 'android.widget.TextView' and @resource-id = 'com.edata.application.ecrapp:id/snackbar_text']</value>
+      </entry>
+      <entry>
+         <key>CUSTOM</key>
+      </entry>
+      <entry>
+         <key>IMAGE</key>
+      </entry>
+      <entry>
+         <key>ACCESSIBILITY</key>
       </entry>
       <entry>
          <key>CLASS_NAME</key>
          <value>android.widget.TextView</value>
       </entry>
       <entry>
-         <key>CUSTOM</key>
-      </entry>
-      <entry>
          <key>ANDROID_VIEWTAG</key>
       </entry>
       <entry>
-         <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;Bu ödeme türü için ödenecek ürün bulunmamaktadır&quot;).resourceId(&quot;com.edata.application.ecrapp:id/snackbar_text&quot;)</value>
-      </entry>
-      <entry>
-         <key>ACCESSIBILITY</key>
-      </entry>
-      <entry>
-         <key>IMAGE</key>
-      </entry>
-      <entry>
          <key>XPATH</key>
-         <value>/hierarchy/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.TextView</value>
+         <value>//*[@resource-id = 'com.edata.application.ecrapp:id/snackbar_text']</value>
       </entry>
    </locatorCollection>
-   <locatorStrategy>ATTRIBUTES</locatorStrategy>
+   <locatorStrategy>XPATH</locatorStrategy>
    <platform>ANDROID</platform>
 </MobileElementEntity>

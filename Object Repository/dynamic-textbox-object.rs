@@ -3,7 +3,7 @@
    <description></description>
    <name>dynamic-textbox-object</name>
    <tag></tag>
-   <elementGuidId>e3d697ad-5ef9-4f90-a434-8dbbea8c724d</elementGuidId>
+   <elementGuidId>c16e4fe9-ed4c-4f48-b309-8955ec9e5183</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
