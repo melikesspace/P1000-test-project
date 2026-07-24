@@ -16,4 +16,36 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import static messageControl.messageControl.*
+import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 
+Mobile.startExistingApplication('com.edata.application.ecrapp')
+imageBtnClick('sales_main_page_button')
+if (Mobile.verifyElementExist(findTestObject('Object Repository/dynamic-label-object',[('text'):'Kasiyer Girişi']), 5, FailureHandling.OPTIONAL)) {
+	cashierAdminLogin()
+}
+
+
+
+btnClick('Su') 
+imageBtnClick('rightSwipe')
+btnClick('Kahve')
+imageBtnClick('soldItems')
+btnClick('İşlem yap')
+btnClick('İndirim')
+labelDetectStartsWith('Tüm ürünleri seç')
+btnClick('Devam')
+labelDetect('C')
+imageBtnClick('two')
+imageBtnClick('zero')
+btnClick('Onayla')
+imageBtnClick('sold_item_cart_menu_home')
+btnClick('Ödeme')
+btnClick('Yemek Fişi')
+String msg = detectMessage()
+if(msg != "")
+	saleEscape(true)
+else{
+	Mobile.delay(3)
+	imageBtnClick('home')
+}

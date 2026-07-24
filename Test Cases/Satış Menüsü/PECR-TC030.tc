@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>dinamik obje test deneme</name>
+   <name>PECR-TC030</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>90db434f-64e0-4a2d-b6e6-ba96556ba264</testCaseGuid>
+   <testCaseGuid>f3ff6faf-210c-4ffe-88e5-2b48a6ac3497</testCaseGuid>
 </TestCaseEntity>

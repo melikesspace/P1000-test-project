@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>PECR-TC0016</name>
+   <name>PECR-TC026</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>14d8b5f2-ec6a-48b8-8c48-b60b8d05c748</testCaseGuid>
+   <testCaseGuid>c47119ce-0c51-4f8b-949e-8af970f5ea0c</testCaseGuid>
 </TestCaseEntity>
